@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ricardo Santos | Personal Trainer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#inicio">RICARDO <span>SANTOS</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#sobre">Sobre</a><a href="#programas">Programas</a><a href="#planos">Planos</a><a href="#faq">Dúvidas</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <figure class="foto">
+    <img src="img/hero.jpg" alt="Personal trainer de braços cruzados">
+    <div class="card c1"><b>1:1</b><small>Atenção individual no seu treino</small></div>
+    <div class="card c2"><b>100%</b><small>Plano feito para o seu objetivo</small></div>
+  </figure>
+  <div class="texto">
+    <h1>Construa sua melhor versão</h1>
+    <p>Sou Ricardo Santos, personal trainer. Monto seu treino de acordo com seu objetivo, seu ritmo e sua rotina.</p>
+    <a class="btn zap">Agendar uma conversa</a>
+  </div>
+</section>
+<ul class="faixa"><li><b>Treino 100% sob medida</b>Nada de ficha pronta</li><li><b>Acompanhamento de perto</b>Ajustes a cada evolução</li><li><b>Técnica e segurança</b>Menos lesão, mais resultado</li><li><b>Presencial ou online</b>Você escolhe</li></ul>
+
+<section id="sobre" class="duas reveal">
+  <img src="img/hero.jpg" alt="Ricardo Santos, personal trainer" loading="lazy" class="retrato">
+  <div>
+    <p class="etq">Quem vai treinar com você</p>
+    <h2>Treino sério, sem complicação</h2>
+    <p>Sou o Ricardo. Meu trabalho é fazer você treinar do jeito certo, com um plano que cabe na sua rotina e acompanha a sua evolução. Aqui você não é mais um número: cada aula é pensada para você.</p>
+    <ul class="check"><li>Registro profissional no CREF: <span class="editar">000000-G/UF</span></li><li>Experiência com iniciantes e com quem já treina</li><li>Orientação de técnica, carga e progressão</li><li>Atendimento direto comigo, sem intermediários</li></ul>
+    <a class="btn zap">Quero conversar com o Ricardo</a>
+  </div>
+</section>
+
+<section id="objetivos" class="reveal">
+  <p class="etq">Para quem é</p>
+  <h2>Qual é o seu objetivo?</h2>
+  <div class="chips">
+    <a class="zap" data-plano="Emagrecer">🔥 Emagrecer</a><a class="zap" data-plano="Ganhar massa muscular">💪 Ganhar massa</a><a class="zap" data-plano="Melhorar o condicionamento">⚡ Mais energia e fôlego</a><a class="zap" data-plano="Sair do sedentarismo">🚶 Começar do zero</a>
+  </div>
+</section>
+
+
+<section id="programas" class="reveal">
+  <h2>Programas para você</h2>
+  <div class="lista">
+    <article><h3>Personal individual</h3><p>Aulas presenciais com acompanhamento de perto e correção de cada movimento.</p><a class="zap" data-plano="Personal individual">Quero este</a></article>
+    <article><h3>Consultoria online</h3><p>Treinos no celular, com vídeos e ajustes, para treinar onde e quando puder.</p><a class="zap" data-plano="Consultoria online">Quero este</a></article>
+    <article><h3>Treino em grupo</h3><p>Turmas pequenas, com energia, motivação e orientação profissional.</p><a class="zap" data-plano="Treino em grupo">Quero este</a></article>
+  </div>
+</section>
+
+<section id="como" class="reveal">
+  <h2>Como começar</h2>
+  <ol>
+    <li><b>Conversa inicial</b>Você conta seu objetivo, sua rotina e seu histórico.</li>
+    <li><b>Avaliação</b>Analisamos seu ponto de partida com segurança.</li>
+    <li><b>Treino e acompanhamento</b>Você treina e o plano evolui junto com você.</li>
+  </ol>
+</section>
+
+<section id="imc" class="reveal">
+  <p class="etq">Ferramenta grátis</p>
+  <h2>Calcule seu IMC</h2>
+  <form id="calc" class="calc">
+    <label>Peso (kg)<input name="peso" type="number" inputmode="decimal" min="30" max="300" step="0.1" required placeholder="70"></label>
+    <label>Altura (cm)<input name="altura" type="number" inputmode="numeric" min="100" max="230" required placeholder="170"></label>
+    <button class="btn">Calcular</button>
+    <div id="res" role="status" hidden></div>
+  </form>
+</section>
+
+<section id="planos" class="reveal">
+  <p class="etq">Planos</p>
+  <h2>Escolha a frequência ideal</h2>
+  <div class="lista">
+    <article><h3>2x por semana</h3><p>Ótimo para começar e criar o hábito.</p><ul class="check"><li>Treino individual</li><li>Ajuste de carga</li></ul><a class="zap" data-plano="plano 2x por semana">Pedir valores</a></article>
+    <article class="top"><span class="tag">Mais escolhido</span><h3>3x por semana</h3><p>O equilíbrio ideal entre rotina e resultado.</p><ul class="check"><li>Treino individual</li><li>Progressão planejada</li><li>Acompanhamento da evolução</li></ul><a class="zap" data-plano="plano 3x por semana">Pedir valores</a></article>
+    <article><h3>4x ou mais</h3><p>Para quem busca desempenho e resultados mais rápidos.</p><ul class="check"><li>Treino individual</li><li>Periodização</li><li>Acompanhamento próximo</li></ul><a class="zap" data-plano="plano 4x ou mais por semana">Pedir valores</a></article>
+  </div>
+  <p class="nota">Valores sob consulta, de acordo com modalidade e horários.</p>
+</section>
+
+<section id="resultados" class="reveal">
+  <p class="etq">Resultados</p>
+  <h2>O que os alunos dizem</h2>
+  <div class="lista">
+    <blockquote><span class="editar">EXEMPLO</span>“Depoimento do aluno aqui, contando o que mudou na rotina e no corpo.”<cite>Nome do aluno</cite></blockquote>
+    <blockquote><span class="editar">EXEMPLO</span>“Depoimento do aluno aqui, falando do acompanhamento do Ricardo.”<cite>Nome do aluno</cite></blockquote>
+    <blockquote><span class="editar">EXEMPLO</span>“Depoimento do aluno aqui, sobre a evolução nos treinos.”<cite>Nome do aluno</cite></blockquote>
+  </div>
+</section>
+
+<section id="dicas" class="reveal">
+  <h2>Cuide da sua constância</h2>
+  <div class="lista">
+    <article class="dica"><img src="img/treino.jpg" alt="Agachamento com barra" loading="lazy"><h3>Comece pelo básico</h3><p>Aprenda a técnica antes de aumentar a carga.</p></article>
+    <article class="dica"><img src="img/alimentacao.jpg" alt="Marmitas equilibradas" loading="lazy"><h3>Alimentação importa</h3><p>Para um plano alimentar, procure um nutricionista.</p></article>
+    <article class="dica"><img src="img/mente.jpg" alt="Homem meditando" loading="lazy"><h3>Constância vence</h3><p>Uma rotina possível vale mais que uma semana perfeita.</p></article>
+  </div>
+</section>
+
+<section id="faq" class="reveal">
+  <p class="etq">Dúvidas</p>
+  <h2>Perguntas frequentes</h2>
+  <div class="faq">
+    <details><summary>Nunca treinei. Posso começar?</summary><p>Pode. O treino começa no seu nível e evolui aos poucos, com orientação em cada exercício.</p></details>
+    <details><summary>Onde acontecem as aulas?</summary><p>Combine com o Ricardo pelo WhatsApp: local, horários e também a opção online.</p></details>
+    <details><summary>Preciso de aparelhos ou academia?</summary><p>Depende do plano. O treino é montado de acordo com o que você tem disponível.</p></details>
+    <details><summary>Quanto tempo até ver resultado?</summary><p>Varia de pessoa para pessoa. Constância e orientação certa fazem toda a diferença.</p></details>
+    <details><summary>Como faço para contratar?</summary><p>É simples: chame no WhatsApp, conte seu objetivo e combine a primeira aula.</p></details>
+  </div>
+</section>
+
+<section id="contato" class="reveal">
+  <div><p class="etq">Primeiro passo</p><h2>Vamos treinar?</h2><p>Conte seu objetivo e o Ricardo responde pelo WhatsApp. Sem compromisso.</p></div>
+  <form id="form">
+    <label>Seu nome<input name="nome" required autocomplete="name"></label>
+    <label>Seu objetivo<select name="objetivo"><option>Emagrecer</option><option>Ganhar massa muscular</option><option>Melhorar o condicionamento</option><option>Sair do sedentarismo</option></select></label>
+    <button class="btn">Enviar pelo WhatsApp</button>
+  </form>
+</section>
+</main>
+<footer><a href="#inicio">Voltar ao topo ↑</a><br>© <span id="ano"></span> Ricardo Santos, personal trainer</footer>
+<a class="btn fixo zap">Falar no WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>
